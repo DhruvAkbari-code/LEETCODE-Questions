@@ -28,6 +28,7 @@ bool isValid(vector<vector<int>> &grid, int r, int c, int n, int expVal)
     if (r < 0 || c < 0 || r >= n || c >= n || grid[r][c] != expVal)
         return false;
 
+        
     if (expVal == n * n - 1)
         return true;
 
